@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211d40">
+<meta name="description" content="ÇİZGİKA - Hayaller Çizgiye Dönüşür!">
+<title>ÇİZGİKA - Hayaller Çizgiye Dönüşür!</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#anasayfa" class="logo">🌈 ÇİZGİKA</a>
+  <button id="menuBtn">☰</button>
+  <nav id="nav">
+    <a href="#anasayfa">Ana Sayfa</a>
+    <a href="#videolar">Çizgi Filmler</a>
+    <a href="#karakterler">Karakterler</a>
+    <a href="#hakkimizda">Hakkımızda</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <button id="installBtn" hidden>Uygulamayı yükle</button>
+</header>
+
+<main>
+<section class="hero" id="anasayfa">
+  <div>
+    <span class="eyebrow">✨ ÇİZGİKA DÜNYASINA HOŞ GELDİN!</span>
+    <h1>Hayaller <span>Çizgiye</span><br>Dönüşür!</h1>
+    <p>Neşeli dostlarımız Pofi, Mimi, Bobo ve Piko ile eğlenceli maceralara hazır mısın?</p>
+    <a class="button" href="#videolar">▶ Çizgi Filmleri İzle</a>
+  </div>
+  <div class="characters-hero">
+    <div>🦊<small>POFİ</small></div>
+    <div>🐰<small>MİMİ</small></div>
+    <div>🐻<small>BOBO</small></div>
+    <div>🐧<small>PİKO</small></div>
+  </div>
+</section>
+
+<section class="ad-area">
+  <small>REKLAM VE İŞ BİRLİĞİ ALANI</small>
+</section>
+
+<section class="section" id="videolar">
+  <h2>🎬 Çizgi Filmlerimiz</h2>
+  <p>En güzel maceralarımız burada!</p>
+  <div id="videoList" class="video-grid"></div>
+  <a class="button" href="https://www.youtube.com/@çizikarakterler" target="_blank" rel="noopener">YouTube Kanalımız</a>
+</section>
+
+<section class="section" id="karakterler">
+  <h2>⭐ Karakterlerimiz</h2>
+  <div class="character-grid">
+    <article><div>🦊</div><h3>Pofi</h3><p>Meraklı, cesur ve enerjik.</p></article>
+    <article><div>🐰</div><h3>Mimi</h3><p>Sevecen ve yardımsever.</p></article>
+    <article><div>🐻</div><h3>Bobo</h3><p>Neşeli ve biraz sakar.</p></article>
+    <article><div>🐧</div><h3>Piko</h3><p>Akıllı ve dikkatli.</p></article>
+  </div>
+</section>
+
+<section class="about section" id="hakkimizda">
+  <h2>ÇİZGİKA Dünyası</h2>
+  <p>Dostluğu, paylaşmayı ve hayal gücünü eğlenceli hikâyelerle buluşturuyoruz. Her bölümde yeni bir macera bizi bekliyor!</p>
+</section>
+
+<section class="section contact" id="iletisim">
+  <h2>Bizimle İletişime Geç</h2>
+  <p>Reklam ve iş birliği için:</p>
+  <a href="mailto:yasindev.tech@gmail.com" class="button">✉ E-posta Gönder</a>
+</section>
+</main>
+
+<footer>
+  <h3>🌈 ÇİZGİKA</h3>
+  <p>Hayaller Çizgiye Dönüşür!</p>
+  <a href="privacy.html">Gizlilik Bilgilendirmesi</a>
+  <p>© 2026 ÇİZGİKA</p>
+</footer>
+
+<div id="videoModal" class="modal">
+  <div class="modal-content">
+    <button id="closeModal">✕</button>
+    <div id="videoFrame"></div>
+    <h3 id="videoTitle"></h3>
+  </div>
+</div>
+
+<script src="videos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
