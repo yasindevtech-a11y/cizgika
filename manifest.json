@@ -1,0 +1,13 @@
+
+{
+  "name": "ÇİZGİKA - Hayaller Çizgiye Dönüşür!",
+  "short_name": "ÇİZGİKA",
+  "description": "Pofi, Mimi, Bobo ve Piko ile çizgi film maceraları.",
+  "lang": "tr-TR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaff",
+  "theme_color": "#211d40",
+  "icons": []
+}
